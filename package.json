@@ -46,5 +46,10 @@
   "devDependencies": {
     "babel-loader": "^8.1.0",
     "gh-pages": "^6.3.0"
+  },
+  "overrides": {
+    "renderkid": {
+      "domutils": "^4.1.0"
+    }
   }
 }
